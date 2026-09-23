@@ -1,7 +1,5 @@
 import { ImageResponse } from "next/og";
 
-export const runtime = "edge";
-
 export const alt = "Emoji Roulette";
 const description = "Spin the wheel of emojis!";
 
