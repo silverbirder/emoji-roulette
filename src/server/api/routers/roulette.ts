@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { randomBytes } from "crypto";
-import { eq, and, notInArray } from "drizzle-orm/expressions";
+import { eq, and, notInArray } from "drizzle-orm";
 import { createTRPCRouter, publicProcedure } from "@/server/api/trpc";
 import { roulettes, rouletteParticipants } from "@/server/db/schema";
 
